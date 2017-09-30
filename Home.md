@@ -1,0 +1,1 @@
+[Develop Doc](http://ota.cdn.sunmi.com/DOC/resource/re_cn/Sunmiprinter%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3.pdf)
